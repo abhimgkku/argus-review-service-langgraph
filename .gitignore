@@ -1,0 +1,25 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Development
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Personal notes
+CHAPTER-FILE-MAP.md
+
+# Operating system
+.DS_Store
+Thumbs.db
